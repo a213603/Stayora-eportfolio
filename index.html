@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Amelia Faradiana's TM2213 Mobile Programming e-Portfolio featuring Stayora projects and laboratory work.">
 <title>Amelia Faradiana | Stayora e-Portfolio</title>
 
 <style>
@@ -257,14 +258,9 @@ section {
     aspect-ratio: 16 / 9;
     border-radius: 12px;
     background: #f2edf3;
-    border: 1px dashed #cbb9d2;
     display: flex;
     align-items: center;
     justify-content: center;
-    text-align: center;
-    padding: 0;
-    color: var(--muted);
-    font-size: .88rem;
     overflow: hidden;
 }
 
@@ -276,7 +272,26 @@ section {
 }
 
 .note {
-    font-size: .82rem;
+    font-size: .85rem;
+    color: var(--muted);
+}
+
+.reflection-box {
+    background: #fbf3fc;
+    border-left: 4px solid var(--rose);
+    border-radius: 10px;
+    padding: 13px 15px;
+    margin-top: 15px;
+}
+
+.reflection-box strong {
+    color: #674477;
+    font-size: .9rem;
+}
+
+.reflection-box p {
+    margin: 5px 0 0;
+    font-size: .9rem;
     color: var(--muted);
 }
 
@@ -303,13 +318,40 @@ section {
     color: var(--muted);
 }
 
-ul {
+.project ul {
     padding-left: 20px;
     color: var(--muted);
 }
 
-li {
+.project li {
     margin: 5px 0;
+}
+
+.project-links {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+.project-button {
+    display: inline-block;
+    background: var(--purple);
+    color: white;
+    padding: 9px 14px;
+    border-radius: 9px;
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+.project-button:hover {
+    background: #714183;
+    text-decoration: none;
+}
+
+.project-button.secondary {
+    background: #f4e6f5;
+    color: #674477;
 }
 
 .reflection {
@@ -322,6 +364,15 @@ li {
     display: flex;
     flex-wrap: wrap;
     gap: 7px;
+}
+
+.resource-list {
+    padding-left: 20px;
+    color: var(--muted);
+}
+
+.resource-list li {
+    margin: 9px 0;
 }
 
 footer {
@@ -460,7 +511,7 @@ footer small {
 
             <div class="info">
                 <small>Instructor</small>
-                <strong>[Add instructor's name]</strong>
+                <strong>Dr Norizal</strong>
             </div>
 
             <div class="info">
@@ -471,9 +522,10 @@ footer small {
 
         <p>
             I am a Computer Science student exploring Android application
-            development. My goal in this course is to strengthen my skills
-            in designing, developing and integrating functional mobile
-            applications using modern Android technologies.
+            development. Throughout this course, I have learned how to
+            design, develop and integrate functional mobile applications
+            using modern Android technologies. This e-Portfolio presents
+            my learning progress through laboratory exercises and projects.
         </p>
     </div>
 </section>
@@ -508,13 +560,23 @@ footer small {
                 </div>
 
                 <p>
-                    Practised creating the application interface with
+                    Practised creating an application interface using
                     Jetpack Compose and arranging UI components to
                     present information clearly.
                 </p>
 
+                <div class="reflection-box">
+                    <strong>Lab 1 Reflection</strong>
+                    <p>
+                        This lab introduced me to the fundamentals of
+                        building Android user interfaces using Jetpack
+                        Compose. I learned how to arrange components and
+                        create a structured interface that is easy for
+                        users to understand.
+                    </p>
+                </div>
+
                 <p class="note">
-                    Video link:
                     <a href="https://youtu.be/iSbKFUAd5oY"
                        target="_blank" rel="noopener">
                         Watch Lab 1 VSR on YouTube
@@ -544,8 +606,18 @@ footer small {
                     application can respond to user actions.
                 </p>
 
+                <div class="reflection-box">
+                    <strong>Lab 2 Reflection</strong>
+                    <p>
+                        Through this lab, I learned how to make an
+                        application respond to user interactions.
+                        I gained a better understanding of state
+                        management and how UI elements can update
+                        according to user actions.
+                    </p>
+                </div>
+
                 <p class="note">
-                    Video link:
                     <a href="https://youtu.be/pAfN5MYo0VA"
                        target="_blank" rel="noopener">
                         Watch Lab 2 VSR on YouTube
@@ -575,8 +647,18 @@ footer small {
                     theming to create a consistent user experience.
                 </p>
 
+                <div class="reflection-box">
+                    <strong>Lab 3 Reflection</strong>
+                    <p>
+                        This lab helped me understand how Material Design
+                        improves the visual consistency of an application.
+                        I learned to customise colours, themes and UI
+                        components to create a more attractive and
+                        user-friendly interface.
+                    </p>
+                </div>
+
                 <p class="note">
-                    Video link:
                     <a href="https://youtu.be/xr-CDAXK_e0"
                        target="_blank" rel="noopener">
                         Watch Lab 3 VSR on YouTube
@@ -606,8 +688,18 @@ footer small {
                     and organised the user flow.
                 </p>
 
+                <div class="reflection-box">
+                    <strong>Lab 4 Reflection</strong>
+                    <p>
+                        I learned how to implement navigation between
+                        different screens in an Android application.
+                        This lab improved my understanding of navigation
+                        routes and how to organise the user flow so users
+                        can move between features easily.
+                    </p>
+                </div>
+
                 <p class="note">
-                    Video link:
                     <a href="https://youtu.be/2vEyFWW9e8A"
                        target="_blank" rel="noopener">
                         Watch Lab 4 VSR on YouTube
@@ -637,8 +729,18 @@ footer small {
                     using Room Database.
                 </p>
 
+                <div class="reflection-box">
+                    <strong>Lab 5 Reflection</strong>
+                    <p>
+                        This lab introduced me to Room Database and
+                        local data persistence in Android applications.
+                        I learned how entities, DAO and database classes
+                        work together to store and retrieve application
+                        information.
+                    </p>
+                </div>
+
                 <p class="note">
-                    Video link:
                     <a href="https://youtu.be/DI805Qn6hgk"
                        target="_blank" rel="noopener">
                         Watch Lab 5 VSR on YouTube
@@ -669,9 +771,29 @@ footer small {
             <h3>Stayora — Accommodation Discovery</h3>
 
             <p>
-                Stayora was developed to help travellers discover
-                accommodation options with access to public transportation,
-                supporting SDG 11: Sustainable Cities and Communities.
+                Stayora is an Android application designed to help
+                travellers explore accommodation options and access
+                public transportation information.
+            </p>
+
+            <p><strong>Problem Statement</strong></p>
+
+            <p>
+                Travellers may find it difficult to identify accommodation
+                options that provide convenient access to public
+                transportation. Limited transport information when
+                exploring accommodation can make travel planning less
+                convenient and affect mobility within cities.
+            </p>
+
+            <p><strong>Proposed Solution</strong></p>
+
+            <p>
+                Stayora provides an accommodation discovery platform
+                that presents transport-related information to help
+                travellers make more informed accommodation choices.
+                The application supports SDG 11 by promoting better
+                accessibility to transportation.
             </p>
 
             <ul>
@@ -679,30 +801,33 @@ footer small {
                 <li>View transport information.</li>
                 <li>Save preferred stays and manage a profile.</li>
                 <li>Navigate between the main application screens.</li>
+                <li>Calculate accommodation prices based on nights.</li>
             </ul>
 
-            <p><strong>Lessons learned</strong></p>
+            <p><strong>Lessons Learned</strong></p>
 
             <p>
-                Project 1 strengthened my understanding of Jetpack Compose,
-                UI design, navigation and shared application state.
-                I learned how to organise screens and connect user
-                interactions to application behaviour.
+                Project 1 strengthened my understanding of Kotlin,
+                Jetpack Compose and Material Design. I gained practical
+                experience implementing navigation, shared application
+                state and user interactions using ViewModel. I also
+                learned how to organise multiple screens into a
+                functional Android application.
             </p>
 
-            <p class="note">
-                VSR:
-                <a href="https://youtu.be/o3C39yNIWLg"
+            <div class="project-links">
+                <a class="project-button"
+                   href="https://youtu.be/o3C39yNIWLg"
                    target="_blank" rel="noopener">
-                    Watch Project 1 VSR on YouTube
+                    Watch Project 1 VSR
                 </a>
-                <br>
-                GitHub:
-                <a href="https://github.com/a213603/Stayora-Project1"
+
+                <a class="project-button secondary"
+                   href="https://github.com/a213603/Stayora-Project1"
                    target="_blank" rel="noopener">
-                    View Project 1 Repository
+                    View on GitHub
                 </a>
-            </p>
+            </div>
         </div>
 
         <div class="video">
@@ -719,43 +844,69 @@ footer small {
         <div>
             <span class="label">Project 2 · Advanced Integration</span>
 
-            <h3>Stayora — Advanced Data, APIs & Sensor Integration</h3>
+            <h3>Stayora — Advanced Data, APIs & Location Integration</h3>
 
             <p>
-                Project 2 extends Stayora with persistent local storage,
-                cloud-based community sharing, external transport data
-                and device location integration.
+                Project 2 extends Stayora by integrating local database
+                storage, cloud-based community sharing, external public
+                transport data and device location services.
+            </p>
+
+            <p><strong>Problem Statement</strong></p>
+
+            <p>
+                Travellers need more than basic accommodation listings
+                when planning their journeys. Without persistent saved
+                accommodation data, community-shared accommodation
+                information and accessible transport information based
+                on location, users may face difficulties organising
+                their travel plans efficiently.
+            </p>
+
+            <p><strong>Proposed Solution</strong></p>
+
+            <p>
+                Stayora Project 2 enhances the application through
+                Room Database, Firebase Firestore, REST API integration
+                and GPS location services. These features allow users
+                to save accommodation locally, share community listings,
+                retrieve transport information and identify nearby
+                transport based on their current location.
             </p>
 
             <ul>
                 <li>Room Database for locally saved accommodation.</li>
-                <li>Firebase Firestore for shared community accommodation.</li>
+                <li>Firebase Firestore for community accommodation sharing.</li>
                 <li>Retrofit and data.gov.my for public transport information.</li>
-                <li>Fused Location Provider for the device's current location.</li>
+                <li>Fused Location Provider for current device location.</li>
+                <li>Nearby transport information and live transport data.</li>
             </ul>
 
-            <p><strong>Lessons learned</strong></p>
+            <p><strong>Lessons Learned</strong></p>
 
             <p>
-                Project 2 helped me understand how a mobile application
-                can work with local and cloud databases, external APIs
-                and device location services. I also gained experience
-                connecting these components to the application interface.
+                Project 2 improved my understanding of integrating
+                multiple technologies into one Android application.
+                I learned how Room Database manages local data and
+                how Firebase Firestore supports cloud-based sharing.
+                I also gained experience working with REST APIs,
+                Retrofit and GPS location services to provide
+                transport-related information.
             </p>
 
-            <p class="note">
-                VSR:
-                <a href="https://youtu.be/K-wcKtBtZ6E"
+            <div class="project-links">
+                <a class="project-button"
+                   href="https://youtu.be/K-wcKtBtZ6E"
                    target="_blank" rel="noopener">
-                    Watch Project 2 VSR on YouTube
+                    Watch Project 2 VSR
                 </a>
-                <br>
-                GitHub:
-                <a href="https://github.com/a213603/Stayora-Project2"
+
+                <a class="project-button secondary"
+                   href="https://github.com/a213603/Stayora-Project2"
                    target="_blank" rel="noopener">
-                    View Project 2 Repository
+                    View on GitHub
                 </a>
-            </p>
+            </div>
         </div>
 
         <div class="video">
@@ -779,16 +930,16 @@ footer small {
         <p>
             Throughout this course, I progressed from building basic
             user interfaces to developing a more complete Android
-            application. The lab exercises helped me understand
-            interaction, Material Design, navigation and local data
-            storage, while the projects allowed me to apply these
-            concepts in Stayora. One of the key learning experiences
-            was integrating Room Database, Firebase Firestore, an
-            external REST API and GPS location into one application.
-            Overall, this journey improved my confidence in Android
-            development and showed me how mobile applications can
-            support more accessible and sustainable communities
-            through SDG 11.
+            application. The laboratory exercises helped me understand
+            user interaction, Material Design, navigation and local
+            data storage, while the projects allowed me to apply these
+            concepts in Stayora. One of the most valuable learning
+            experiences was integrating Room Database, Firebase
+            Firestore, external REST APIs and GPS location services
+            into one application. Overall, this journey improved my
+            confidence in Android development and showed me how
+            mobile applications can support more accessible and
+            sustainable communities through SDG 11.
         </p>
     </div>
 </section>
@@ -831,7 +982,7 @@ footer small {
         <div class="card">
             <h3>APIs & Libraries</h3>
 
-            <ul>
+            <ul class="resource-list">
                 <li>
                     <a href="https://data.gov.my/"
                        target="_blank" rel="noopener">
@@ -888,26 +1039,29 @@ footer small {
             <p>
                 AI tools were used as learning and development support
                 for brainstorming, understanding programming concepts,
-                troubleshooting and refining documentation. The
-                application implementation and demonstrations were
-                reviewed and tested as part of the project work.
+                troubleshooting and refining documentation. AI
+                assistance was used to support the development process
+                while the application implementation and demonstrations
+                were reviewed and tested as part of the project work.
             </p>
 
             <h3>Project Repositories</h3>
 
-            <p>
-                <a href="https://github.com/a213603/Stayora-Project1"
-                   target="_blank" rel="noopener">
-                    Stayora Project 1 – GitHub
-                </a>
-            </p>
+            <ul class="resource-list">
+                <li>
+                    <a href="https://github.com/a213603/Stayora-Project1"
+                       target="_blank" rel="noopener">
+                        Stayora Project 1 – GitHub
+                    </a>
+                </li>
 
-            <p>
-                <a href="https://github.com/a213603/Stayora-Project2"
-                   target="_blank" rel="noopener">
-                    Stayora Project 2 – GitHub
-                </a>
-            </p>
+                <li>
+                    <a href="https://github.com/a213603/Stayora-Project2"
+                       target="_blank" rel="noopener">
+                        Stayora Project 2 – GitHub
+                    </a>
+                </li>
+            </ul>
         </div>
     </div>
 </section>
