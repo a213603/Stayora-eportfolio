@@ -262,9 +262,10 @@ section {
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 14px;
+    padding: 0;
     color: var(--muted);
     font-size: .88rem;
+    overflow: hidden;
 }
 
 .video iframe {
@@ -323,11 +324,6 @@ li {
     gap: 7px;
 }
 
-.placeholder {
-    color: #9a657f;
-    font-weight: 750;
-}
-
 footer {
     background: #3d3043;
     color: #fff4fb;
@@ -379,6 +375,7 @@ footer small {
 
 <body>
 
+<!-- NAVIGATION -->
 <nav>
     <div class="nav">
         <a class="brand" href="#home">STAYORA ✦ E-PORTFOLIO</a>
@@ -395,6 +392,7 @@ footer small {
     </div>
 </nav>
 
+<!-- HOME -->
 <header class="hero" id="home">
     <div class="hero-inner">
         <div>
@@ -430,6 +428,7 @@ footer small {
     </div>
 </header>
 
+<!-- STUDENT PROFILE -->
 <section id="profile">
     <div class="head">
         <div class="kicker">A little about me</div>
@@ -461,7 +460,7 @@ footer small {
 
             <div class="info">
                 <small>Instructor</small>
-                <strong class="placeholder">[Add instructor's name]</strong>
+                <strong>[Add instructor's name]</strong>
             </div>
 
             <div class="info">
@@ -479,6 +478,7 @@ footer small {
     </div>
 </section>
 
+<!-- LAB SUBMISSIONS -->
 <section id="labs">
     <div class="head">
         <div class="kicker">Learning by building</div>
@@ -650,6 +650,7 @@ footer small {
     </div>
 </section>
 
+<!-- PROJECT SUBMISSIONS -->
 <section id="projects">
     <div class="head">
         <div class="kicker">Putting it together</div>
@@ -697,9 +698,10 @@ footer small {
                 </a>
                 <br>
                 GitHub:
-                <span class="placeholder">
-                    [Add Project 1 repository URL]
-                </span>
+                <a href="https://github.com/a213603/Stayora-Project1"
+                   target="_blank" rel="noopener">
+                    View Project 1 Repository
+                </a>
             </p>
         </div>
 
@@ -749,9 +751,10 @@ footer small {
                 </a>
                 <br>
                 GitHub:
-                <span class="placeholder">
-                    [Add Project 2 repository URL]
-                </span>
+                <a href="https://github.com/a213603/Stayora-Project2"
+                   target="_blank" rel="noopener">
+                    View Project 2 Repository
+                </a>
             </p>
         </div>
 
@@ -765,6 +768,7 @@ footer small {
     </article>
 </section>
 
+<!-- REFLECTION -->
 <section id="reflection">
     <div class="head">
         <div class="kicker">Looking back</div>
@@ -789,6 +793,7 @@ footer small {
     </div>
 </section>
 
+<!-- SKILLS -->
 <section id="skills">
     <div class="head">
         <div class="kicker">Tools & technologies</div>
@@ -815,6 +820,7 @@ footer small {
     </div>
 </section>
 
+<!-- RESOURCES -->
 <section id="resources">
     <div class="head">
         <div class="kicker">References & acknowledgement</div>
@@ -887,15 +893,26 @@ footer small {
                 reviewed and tested as part of the project work.
             </p>
 
-            <h3>Project Repository</h3>
+            <h3>Project Repositories</h3>
 
-            <p class="placeholder">
-                [Add your GitHub project repository link]
+            <p>
+                <a href="https://github.com/a213603/Stayora-Project1"
+                   target="_blank" rel="noopener">
+                    Stayora Project 1 – GitHub
+                </a>
+            </p>
+
+            <p>
+                <a href="https://github.com/a213603/Stayora-Project2"
+                   target="_blank" rel="noopener">
+                    Stayora Project 2 – GitHub
+                </a>
             </p>
         </div>
     </div>
 </section>
 
+<!-- FOOTER -->
 <footer>
     <p><strong>Amelia Faradiana · A213603</strong></p>
     <p>TM2213 Mobile Programming · Stayora e-Portfolio</p>
