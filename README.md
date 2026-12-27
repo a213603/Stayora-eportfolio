@@ -40,7 +40,7 @@ Stayora supports **SDG 11: Sustainable Cities and Communities**, with a focus on
 
 ## Live E-Portfolio
 
-[View My E-Portfolio](https://a213603.github.io/eportfolio/)
+[View My E-Portfolio](https://a213603.github.io/Stayora-eportfolio/)
 
 ## Technologies Used
 
