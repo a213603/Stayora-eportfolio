@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,9 +20,7 @@
     --shadow: 0 14px 35px #69496f19;
 }
 
-* {
-    box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 html {
     scroll-behavior: smooth;
@@ -42,9 +39,7 @@ a {
     text-decoration: none;
 }
 
-a:hover {
-    text-decoration: underline;
-}
+a:hover { text-decoration: underline; }
 
 nav {
     position: sticky;
@@ -79,18 +74,11 @@ nav {
     font-weight: 650;
 }
 
-.links a {
-    color: var(--ink);
-}
+.links a { color: var(--ink); }
 
 .hero {
     padding: 76px 22px;
-    background: linear-gradient(
-        120deg,
-        #f6d3df,
-        #f8e9ed 48%,
-        #e5d5f8
-    );
+    background: linear-gradient(120deg, #f6d3df, #f8e9ed 48%, #e5d5f8);
 }
 
 .hero-inner {
@@ -102,8 +90,7 @@ nav {
     align-items: center;
 }
 
-.eyebrow,
-.kicker {
+.eyebrow, .kicker {
     font-size: .75rem;
     text-transform: uppercase;
     letter-spacing: .14em;
@@ -130,14 +117,12 @@ h3 {
     color: #674477;
 }
 
-.hero p,
-.lead {
+.hero p, .lead {
     color: var(--muted);
     max-width: 730px;
 }
 
-.hero-card,
-.card {
+.hero-card, .card {
     background: var(--paper);
     border: 1px solid var(--line);
     border-radius: 21px;
@@ -145,16 +130,11 @@ h3 {
     box-shadow: var(--shadow);
 }
 
-.hero-card {
-    background: #fffdfbbd;
-}
+.hero-card { background: #fffdfbbd; }
 
-.emoji {
-    font-size: 3rem;
-}
+.emoji { font-size: 3rem; }
 
-.pill,
-.tag {
+.pill, .tag {
     display: inline-block;
     border-radius: 99px;
     padding: 7px 12px;
@@ -187,9 +167,7 @@ section {
     padding: 55px 22px;
 }
 
-.head {
-    margin-bottom: 23px;
-}
+.head { margin-bottom: 23px; }
 
 .grid {
     display: grid;
@@ -218,9 +196,7 @@ section {
     letter-spacing: .08em;
 }
 
-.info strong {
-    display: block;
-}
+.info strong { display: block; }
 
 .lab-grid {
     display: grid;
@@ -241,8 +217,7 @@ section {
     background: linear-gradient(110deg, #fce6ed, #f0e7fb);
 }
 
-.lab-top span,
-.label {
+.lab-top span, .label {
     font-size: .72rem;
     text-transform: uppercase;
     letter-spacing: .1em;
@@ -250,9 +225,7 @@ section {
     color: #96627f;
 }
 
-.lab-body {
-    padding: 18px;
-}
+.lab-body { padding: 18px; }
 
 .video {
     aspect-ratio: 16 / 9;
@@ -302,9 +275,7 @@ section {
     align-items: start;
 }
 
-.project + .project {
-    margin-top: 20px;
-}
+.project + .project { margin-top: 20px; }
 
 .label {
     display: inline-block;
@@ -314,18 +285,14 @@ section {
     margin-bottom: 9px;
 }
 
-.project p {
-    color: var(--muted);
-}
+.project p { color: var(--muted); }
 
 .project ul {
     padding-left: 20px;
     color: var(--muted);
 }
 
-.project li {
-    margin: 5px 0;
-}
+.project li { margin: 5px 0; }
 
 .project-links {
     display: flex;
@@ -354,11 +321,56 @@ section {
     color: #674477;
 }
 
+/* SCREENSHOT GALLERY */
+.screenshot-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.screenshot-card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 17px;
+    padding: 12px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.screenshot-card img {
+    display: block;
+    width: 100%;
+    height: 330px;
+    object-fit: contain;
+    object-position: top center;
+    background: #f8f0f5;
+    border-radius: 11px;
+}
+
+.screenshot-card h3 {
+    margin: 12px 2px 4px;
+    font-size: .98rem;
+}
+
+.screenshot-card p {
+    margin: 0 2px 4px;
+    color: var(--muted);
+    font-size: .84rem;
+}
+
 .reflection {
     background: linear-gradient(120deg, #f9e6ed, #eee5fa);
     border-radius: 20px;
     padding: 24px;
 }
+
+.reflection p {
+    color: #665b69;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.reflection p:last-child { margin-bottom: 0; }
 
 .tag-list {
     display: flex;
@@ -371,9 +383,7 @@ section {
     color: var(--muted);
 }
 
-.resource-list li {
-    margin: 9px 0;
-}
+.resource-list li { margin: 9px 0; }
 
 footer {
     background: #3d3043;
@@ -382,19 +392,18 @@ footer {
     padding: 28px;
 }
 
-footer p {
-    margin: 4px;
-}
+footer p { margin: 4px; }
 
-footer small {
-    color: #d9c9dc;
+footer small { color: #d9c9dc; }
+
+@media (max-width: 900px) {
+    .screenshot-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 @media (max-width: 760px) {
-    .hero-inner,
-    .grid,
-    .lab-grid,
-    .project {
+    .hero-inner, .grid, .lab-grid, .project {
         grid-template-columns: 1fr;
     }
 
@@ -403,23 +412,23 @@ footer small {
         flex-direction: column;
     }
 
-    .links {
-        gap: 11px;
-    }
+    .links { gap: 11px; }
 
-    .hero {
-        padding: 52px 20px;
-    }
+    .hero { padding: 52px 20px; }
 
-    section {
-        padding: 42px 18px;
+    section { padding: 42px 18px; }
+}
+
+@media (max-width: 520px) {
+    .screenshot-grid { grid-template-columns: 1fr; }
+    .screenshot-card img {
+        height: auto;
+        max-height: 620px;
     }
 }
 
 @media (max-width: 420px) {
-    .profile {
-        grid-template-columns: 1fr;
-    }
+    .profile { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -436,6 +445,7 @@ footer small {
             <a href="#profile">Profile</a>
             <a href="#labs">Labs</a>
             <a href="#projects">Projects</a>
+            <a href="#screenshots">Screenshots</a>
             <a href="#reflection">Reflection</a>
             <a href="#skills">Skills</a>
             <a href="#resources">Resources</a>
@@ -448,7 +458,6 @@ footer small {
     <div class="hero-inner">
         <div>
             <div class="eyebrow">TM2213 · Mobile Programming</div>
-
             <h1>Amelia's<br>Stayora Journey</h1>
 
             <p>
@@ -552,11 +561,8 @@ footer small {
 
             <div class="lab-body">
                 <div class="video">
-                    <iframe
-                        src="https://www.youtube.com/embed/iSbKFUAd5oY"
-                        title="Lab 1 VSR"
-                        allowfullscreen>
-                    </iframe>
+                    <iframe src="https://www.youtube.com/embed/iSbKFUAd5oY"
+                        title="Lab 1 VSR" allowfullscreen></iframe>
                 </div>
 
                 <p>
@@ -568,17 +574,12 @@ footer small {
                 <div class="reflection-box">
                     <strong>Lab 1 Reflection</strong>
                     <p>
-                        This lab introduced me to the fundamentals of
-                        building Android user interfaces using Jetpack
-                        Compose. I learned how to arrange components and
-                        create a structured interface that is easy for
-                        users to understand.
+                        This lab introduced me to building Android interfaces with Jetpack Compose. I practised arranging UI elements with layout components such as Column and Row, and adjusting spacing and alignment so the content appeared in the intended positions. This helped me understand how a screen is constructed from smaller reusable composables.
                     </p>
                 </div>
 
                 <p class="note">
-                    <a href="https://youtu.be/iSbKFUAd5oY"
-                       target="_blank" rel="noopener">
+                    <a href="https://youtu.be/iSbKFUAd5oY" target="_blank" rel="noopener">
                         Watch Lab 1 VSR on YouTube
                     </a>
                 </p>
@@ -594,11 +595,8 @@ footer small {
 
             <div class="lab-body">
                 <div class="video">
-                    <iframe
-                        src="https://www.youtube.com/embed/pAfN5MYo0VA"
-                        title="Lab 2 VSR"
-                        allowfullscreen>
-                    </iframe>
+                    <iframe src="https://www.youtube.com/embed/pAfN5MYo0VA"
+                        title="Lab 2 VSR" allowfullscreen></iframe>
                 </div>
 
                 <p>
@@ -609,17 +607,12 @@ footer small {
                 <div class="reflection-box">
                     <strong>Lab 2 Reflection</strong>
                     <p>
-                        Through this lab, I learned how to make an
-                        application respond to user interactions.
-                        I gained a better understanding of state
-                        management and how UI elements can update
-                        according to user actions.
+                        In this lab, I worked with interactive UI elements and state so the screen could respond to user input. While building the search interaction, I learned that the value typed into a text field and the value used to filter results may need to be managed separately. Using state and onValueChange helped me update the interface when the user entered or submitted a search.
                     </p>
                 </div>
 
                 <p class="note">
-                    <a href="https://youtu.be/pAfN5MYo0VA"
-                       target="_blank" rel="noopener">
+                    <a href="https://youtu.be/pAfN5MYo0VA" target="_blank" rel="noopener">
                         Watch Lab 2 VSR on YouTube
                     </a>
                 </p>
@@ -635,11 +628,8 @@ footer small {
 
             <div class="lab-body">
                 <div class="video">
-                    <iframe
-                        src="https://www.youtube.com/embed/xr-CDAXK_e0"
-                        title="Lab 3 VSR"
-                        allowfullscreen>
-                    </iframe>
+                    <iframe src="https://www.youtube.com/embed/xr-CDAXK_e0"
+                        title="Lab 3 VSR" allowfullscreen></iframe>
                 </div>
 
                 <p>
@@ -650,17 +640,12 @@ footer small {
                 <div class="reflection-box">
                     <strong>Lab 3 Reflection</strong>
                     <p>
-                        This lab helped me understand how Material Design
-                        improves the visual consistency of an application.
-                        I learned to customise colours, themes and UI
-                        components to create a more attractive and
-                        user-friendly interface.
+                        This lab focused on applying Material Design to make the interface more consistent. I worked with Material components, themes, colours, shapes and typography, and explored expandable content using Boolean state and animateContentSize. I learned that a consistent theme improves usability, while small animations can make changes in the interface easier to follow.
                     </p>
                 </div>
 
                 <p class="note">
-                    <a href="https://youtu.be/xr-CDAXK_e0"
-                       target="_blank" rel="noopener">
+                    <a href="https://youtu.be/xr-CDAXK_e0" target="_blank" rel="noopener">
                         Watch Lab 3 VSR on YouTube
                     </a>
                 </p>
@@ -676,11 +661,8 @@ footer small {
 
             <div class="lab-body">
                 <div class="video">
-                    <iframe
-                        src="https://www.youtube.com/embed/2vEyFWW9e8A"
-                        title="Lab 4 VSR"
-                        allowfullscreen>
-                    </iframe>
+                    <iframe src="https://www.youtube.com/embed/2vEyFWW9e8A"
+                        title="Lab 4 VSR" allowfullscreen></iframe>
                 </div>
 
                 <p>
@@ -691,17 +673,12 @@ footer small {
                 <div class="reflection-box">
                     <strong>Lab 4 Reflection</strong>
                     <p>
-                        I learned how to implement navigation between
-                        different screens in an Android application.
-                        This lab improved my understanding of navigation
-                        routes and how to organise the user flow so users
-                        can move between features easily.
+                        In this lab, I practised connecting screens and organising the navigation flow of an Android application. I learned to associate navigation actions with the correct destinations and to keep the movement between screens predictable. Testing each navigation action helped me identify whether the user could reach the intended feature without getting stuck.
                     </p>
                 </div>
 
                 <p class="note">
-                    <a href="https://youtu.be/2vEyFWW9e8A"
-                       target="_blank" rel="noopener">
+                    <a href="https://youtu.be/2vEyFWW9e8A" target="_blank" rel="noopener">
                         Watch Lab 4 VSR on YouTube
                     </a>
                 </p>
@@ -717,11 +694,8 @@ footer small {
 
             <div class="lab-body">
                 <div class="video">
-                    <iframe
-                        src="https://www.youtube.com/embed/DI805Qn6hgk"
-                        title="Lab 5 VSR"
-                        allowfullscreen>
-                    </iframe>
+                    <iframe src="https://www.youtube.com/embed/DI805Qn6hgk"
+                        title="Lab 5 VSR" allowfullscreen></iframe>
                 </div>
 
                 <p>
@@ -732,17 +706,12 @@ footer small {
                 <div class="reflection-box">
                     <strong>Lab 5 Reflection</strong>
                     <p>
-                        This lab introduced me to Room Database and
-                        local data persistence in Android applications.
-                        I learned how entities, DAO and database classes
-                        work together to store and retrieve application
-                        information.
+                        This lab introduced me to Room Database and the structure needed for local data persistence. I learned how an Entity represents a table, a DAO defines database operations, and the Database class provides access to the data layer. These concepts became useful when I developed Stayora's Saved Stays feature, where accommodation information needed to remain available beyond temporary UI state.
                     </p>
                 </div>
 
                 <p class="note">
-                    <a href="https://youtu.be/DI805Qn6hgk"
-                       target="_blank" rel="noopener">
+                    <a href="https://youtu.be/DI805Qn6hgk" target="_blank" rel="noopener">
                         Watch Lab 5 VSR on YouTube
                     </a>
                 </p>
@@ -767,7 +736,6 @@ footer small {
     <article class="card project">
         <div>
             <span class="label">Project 1 · Foundation</span>
-
             <h3>Stayora — Accommodation Discovery</h3>
 
             <p>
@@ -777,7 +745,6 @@ footer small {
             </p>
 
             <p><strong>Problem Statement</strong></p>
-
             <p>
                 Travellers may find it difficult to identify accommodation
                 options that provide convenient access to public
@@ -787,7 +754,6 @@ footer small {
             </p>
 
             <p><strong>Proposed Solution</strong></p>
-
             <p>
                 Stayora provides an accommodation discovery platform
                 that presents transport-related information to help
@@ -805,7 +771,6 @@ footer small {
             </ul>
 
             <p><strong>Lessons Learned</strong></p>
-
             <p>
                 Project 1 strengthened my understanding of Kotlin,
                 Jetpack Compose and Material Design. I gained practical
@@ -816,26 +781,18 @@ footer small {
             </p>
 
             <div class="project-links">
-                <a class="project-button"
-                   href="https://youtu.be/o3C39yNIWLg"
-                   target="_blank" rel="noopener">
-                    Watch Project 1 VSR
-                </a>
+                <a class="project-button" href="https://youtu.be/o3C39yNIWLg"
+                   target="_blank" rel="noopener">Watch Project 1 VSR</a>
 
                 <a class="project-button secondary"
                    href="https://github.com/a213603/Stayora-Project1"
-                   target="_blank" rel="noopener">
-                    View on GitHub
-                </a>
+                   target="_blank" rel="noopener">View on GitHub</a>
             </div>
         </div>
 
         <div class="video">
-            <iframe
-                src="https://www.youtube.com/embed/o3C39yNIWLg"
-                title="Project 1 VSR - Stayora"
-                allowfullscreen>
-            </iframe>
+            <iframe src="https://www.youtube.com/embed/o3C39yNIWLg"
+                title="Project 1 VSR - Stayora" allowfullscreen></iframe>
         </div>
     </article>
 
@@ -843,7 +800,6 @@ footer small {
     <article class="card project">
         <div>
             <span class="label">Project 2 · Advanced Integration</span>
-
             <h3>Stayora — Advanced Data, APIs & Location Integration</h3>
 
             <p>
@@ -853,7 +809,6 @@ footer small {
             </p>
 
             <p><strong>Problem Statement</strong></p>
-
             <p>
                 Travellers need more than basic accommodation listings
                 when planning their journeys. Without persistent saved
@@ -864,7 +819,6 @@ footer small {
             </p>
 
             <p><strong>Proposed Solution</strong></p>
-
             <p>
                 Stayora Project 2 enhances the application through
                 Room Database, Firebase Firestore, REST API integration
@@ -883,7 +837,6 @@ footer small {
             </ul>
 
             <p><strong>Lessons Learned</strong></p>
-
             <p>
                 Project 2 improved my understanding of integrating
                 multiple technologies into one Android application.
@@ -895,28 +848,84 @@ footer small {
             </p>
 
             <div class="project-links">
-                <a class="project-button"
-                   href="https://youtu.be/K-wcKtBtZ6E"
-                   target="_blank" rel="noopener">
-                    Watch Project 2 VSR
-                </a>
+                <a class="project-button" href="https://youtu.be/K-wcKtBtZ6E"
+                   target="_blank" rel="noopener">Watch Project 2 VSR</a>
 
                 <a class="project-button secondary"
                    href="https://github.com/a213603/Stayora-Project2"
-                   target="_blank" rel="noopener">
-                    View on GitHub
-                </a>
+                   target="_blank" rel="noopener">View on GitHub</a>
             </div>
         </div>
 
         <div class="video">
-            <iframe
-                src="https://www.youtube.com/embed/K-wcKtBtZ6E"
-                title="Project 2 VSR - Stayora"
-                allowfullscreen>
-            </iframe>
+            <iframe src="https://www.youtube.com/embed/K-wcKtBtZ6E"
+                title="Project 2 VSR - Stayora" allowfullscreen></iframe>
         </div>
     </article>
+</section>
+
+<!-- APP SCREENSHOT EVIDENCE -->
+<section id="screenshots">
+    <div class="head">
+        <div class="kicker">Application evidence</div>
+        <h2>Stayora App Screenshots</h2>
+        <p class="lead">
+            Screenshots of the actual Stayora application, showing its main
+            screens and features developed during Project 1 and Project 2.
+        </p>
+    </div>
+
+    <div class="screenshot-grid">
+
+        <article class="screenshot-card">
+            <img src="images/login.png" alt="Stayora login screen" loading="lazy">
+            <h3>Figure 1: Login Screen</h3>
+            <p>Allows existing users to sign in to their Stayora account.</p>
+        </article>
+
+        <article class="screenshot-card">
+            <img src="images/register.png" alt="Stayora registration screen" loading="lazy">
+            <h3>Figure 2: Registration Screen</h3>
+            <p>Provides fields for new users to create an account.</p>
+        </article>
+
+        <article class="screenshot-card">
+            <img src="images/explore.png" alt="Stayora Explore screen" loading="lazy">
+            <h3>Figure 3: Explore Screen</h3>
+            <p>Displays accommodation listings across the supported destinations.</p>
+        </article>
+
+        <article class="screenshot-card">
+            <img src="images/transport.png" alt="Stayora public transport screen" loading="lazy">
+            <h3>Figure 4: Transport Screen</h3>
+            <p>Shows the current location and nearby public transport information, including live vehicle data.</p>
+        </article>
+
+        <article class="screenshot-card">
+            <img src="images/calculator.png" alt="Stayora price calculator screen" loading="lazy">
+            <h3>Figure 5: Price Calculator</h3>
+            <p>Estimates the accommodation cost based on the selected stay and number of nights.</p>
+        </article>
+
+        <article class="screenshot-card">
+            <img src="images/saved.png" alt="Stayora saved stays screen" loading="lazy">
+            <h3>Figure 6: Saved Stays Screen</h3>
+            <p>Displays favourite accommodation listings and their public transport access details.</p>
+        </article>
+
+        <article class="screenshot-card">
+            <img src="images/profile.png" alt="Stayora profile screen" loading="lazy">
+            <h3>Figure 7: Profile Screen</h3>
+            <p>Allows users to view and update their account information.</p>
+        </article>
+
+        <article class="screenshot-card">
+            <img src="images/community.png" alt="Stayora Community Stays screen" loading="lazy">
+            <h3>Figure 8: Community Stays Screen</h3>
+            <p>Displays accommodation shared by the Stayora community through Firebase Firestore.</p>
+        </article>
+
+    </div>
 </section>
 
 <!-- REFLECTION -->
@@ -928,18 +937,19 @@ footer small {
 
     <div class="reflection">
         <p>
-            Throughout this course, I progressed from building basic
-            user interfaces to developing a more complete Android
-            application. The laboratory exercises helped me understand
-            user interaction, Material Design, navigation and local
-            data storage, while the projects allowed me to apply these
-            concepts in Stayora. One of the most valuable learning
-            experiences was integrating Room Database, Firebase
-            Firestore, external REST APIs and GPS location services
-            into one application. Overall, this journey improved my
-            confidence in Android development and showed me how
-            mobile applications can support more accessible and
-            sustainable communities through SDG 11.
+            Throughout the TM2213 Mobile Programming course, I developed my Android programming skills step by step through five laboratory sessions and two projects. In the early labs, I learned to build interfaces with Jetpack Compose, manage user input and state, apply Material Design and connect screens through navigation. Lab 5 introduced me to Room Database and the roles of Entity, DAO and Database in storing information locally. These practical exercises gave me the foundation to develop Stayora beyond a simple interface.
+        </p>
+
+        <p>
+            During Project 1, I combined the concepts by creating an accommodation discovery application with login and registration, Explore, Saved, Profile and Price Calculator features. Project 2 challenged me to extend the application with Room Database, Firebase Firestore, Retrofit and GPS. I faced real implementation problems during this process. For example, the Saved Stays screen crashed because an outdated drawable resource reference could not be resolved. I investigated the image lookup and corrected the resource reference so the relevant accommodation image could be displayed. I also found that the Community Stays upload function needed to be connected properly to the screen before users could share accommodation through Firestore. Connecting the UI action to the Firestore ViewModel function and testing the upload flow helped resolve this issue.
+        </p>
+
+        <p>
+            Working with data.gov.my and the Fused Location Provider also taught me that API responses, device permissions, location data and UI updates must be handled together. I learned to check build output, inspect runtime behaviour and test features after making changes instead of assuming that a successful build means every feature works correctly.
+        </p>
+
+        <p>
+            Overall, this course taught me that mobile application development involves more than designing attractive screens. It requires debugging, data management, integration, testing and attention to the user experience. Stayora also helped me understand how a mobile application can support SDG 11 by helping travellers consider public transport accessibility when exploring accommodation. I am more confident in developing Android applications and integrating different technologies than I was at the beginning of the course.
         </p>
     </div>
 </section>
